@@ -45,6 +45,7 @@ hook には環境変数 `CLAUDE_PLUGIN_OPTION_<KEY>`（キーは大文字）で�
 
 - 既定は `hooks/hooks.json`。入れるだけで動き、更新も削除もプラグインの操作で済む
 - 導入スクリプト方式を選ぶのは、Git Bash の無い Windows でも確実に動かしたいとき、プラグインの有効・無効と切り離したいときなど。理由を README に書く
+- mod は `hooks/hooks.json` の `modules` に TypeScript・JavaScript のモジュールを書く。対象リポジトリに mod の雛形があれば合わせ、書き方は Claude Code 同梱の `plugin-authoring` スキルに従う
 - スキルは `skills/<name>/SKILL.md` にそのまま置く。呼び出しは `/<plugin>:<skill>` になる。本文中のパスは `${CLAUDE_SKILL_DIR}` からの相対にする
 
 ## プラグインの構成
