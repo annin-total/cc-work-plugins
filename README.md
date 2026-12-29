@@ -22,6 +22,7 @@ Claude Code の中では `/plugin`、シェルでは `claude plugin` で操作�
 | [hearing](plugins/hearing/README.md) | Claude Code の履歴から利用の重さを推定し、本人へのヒアリングと合わせた調書を作る |
 | [retitle](plugins/retitle/README.md) | 作業の趣旨が変わるたびにセッションタイトルを「要約 · ブランチ」へ付け直す hook を導入する |
 | [pluginize](plugins/pluginize/README.md) | 自作のスキル・hook・mod をこのマーケットプレイスの規約に合わせてプラグインとして追加・更新し、PR・手元への反映・元ファイルの整理まで行う |
+| [gitignore-sync](plugins/gitignore-sync/README.md) | `.gitignore` 対象なのに追跡されているファイルを手元に残したまま追跡解除し、誤って push した秘密ファイルを履歴から消す |
 
 前提・使い方・費用・更新と削除の注意は、各プラグインの README に書く。
 
