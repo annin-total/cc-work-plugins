@@ -1,7 +1,7 @@
 {
   "name": "pluginize",
-  "version": "0.1.1",
-  "description": "自作の hook・スキルをマーケットプレイスの規約に合わせて調整し、プラグインとして取り込む PR を作る",
+  "version": "0.2.0",
+  "description": "自作のスキル・hook・mod を規約に合わせてプラグインとして追加・更新し、PR・反映・元ファイルの整理まで行う",
   "author": {
     "name": "annin-total"
   },

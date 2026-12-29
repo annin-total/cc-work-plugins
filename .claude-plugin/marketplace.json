@@ -18,7 +18,7 @@
     {
       "name": "pluginize",
       "source": "./plugins/pluginize",
-      "description": "自作の hook・スキルを規約に合わせて調整し、プラグインとして取り込む PR を作る /pluginize:pluginize"
+      "description": "自作のスキル・hook・mod を規約に合わせてプラグインとして追加・更新し、PR・反映・元ファイルの整理まで行う /pluginize:pluginize"
     }
   ]
 }
