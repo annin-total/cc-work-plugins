@@ -8,6 +8,6 @@
     }
   },
   "enabledPlugins": {
-    "pluginize@cc-work-plugins": true
+    "work-pluginize@cc-work-plugins": true
   }
 }
