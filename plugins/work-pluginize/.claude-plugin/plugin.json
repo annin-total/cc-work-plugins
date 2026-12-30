@@ -1,0 +1,9 @@
+{
+  "name": "work-pluginize",
+  "version": "0.3.0",
+  "description": "自作のスキル・hook・mod を規約に合わせてプラグインとして追加・更新し、動作検証・PR・マージまで行う（手元のファイルは残す）",
+  "author": {
+    "name": "annin-total"
+  },
+  "license": "MIT"
+}
